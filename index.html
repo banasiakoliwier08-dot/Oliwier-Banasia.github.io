@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameZone - portal o grach</title>
+  <link rel="stylesheet" href="Oliwier Banasiak 2p2.css">
+  <script src="script oliwier banasiak.js" defer></script>
+</head>
+<body>
+  <header class="naglowek" id="start">
+    <nav class="nawigacja">
+      <a class="logo" href="#start">GameZone</a>
+      <a href="#gry">Gry</a>
+      <a href="#ciekawostka">Ciekawostka</a>
+      <a href="#logowanie">Logowanie</a>
+      <button id="przelaczMotyw" class="przycisk-motywu" type="button">
+        Zmień motyw
+      </button>
+    </nav>
+
+    <section class="powitanie">
+      <p class="etykieta">Mini-portal o grach</p>
+      <h1>Witaj w GameZone</h1>
+      <p>Znajdziesz tu kilka popularnych gier i ciekawostkę, która zmienia się po odświeżeniu strony.</p>
+      <a class="przycisk" href="#gry">Zobacz gry</a>
+    </section>
+  </header>
+
+  <main>
+    <section class="sekcja" id="gry">
+      <p class="etykieta">Kilka znanych tytułów</p>
+      <h2>Lista gier</h2>
+      <div id="listaGier" class="karty"></div>
+    </section>
+
+    <section class="sekcja ciekawostka" id="ciekawostka">
+      <p class="etykieta">Losowa ciekawostka</p>
+      <h2>Wiesz, że...</h2>
+      <p id="tekstCiekawostki" class="tekst-ciekawostki"></p>
+    </section>
+
+    <section class="sekcja logowanie" id="logowanie">
+      <h2>Zaloguj się</h2>
+      <p>Wpisz swój login, żeby wyświetlić powitanie.</p>
+
+      <form id="formularzLogowania">
+        <label for="login">Login:</label>
+        <div class="wiersz-formularza">
+          <input id="login" type="text" placeholder="Wpisz login">
+          <button class="przycisk" type="submit">Zaloguj się</button>
+        </div>
+      </form>
+
+      <p id="komunikat" class="komunikat"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>GameZone - mini-portal o grach</p>
+  </footer>
+</body>
+</html>

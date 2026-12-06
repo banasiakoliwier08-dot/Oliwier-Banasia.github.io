@@ -1,0 +1,211 @@
+body {
+  margin: 0;
+  background: #f5f4ff;
+  color: #202034;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+body.ciemny-motyw {
+  background: #171725;
+  color: #f5f3ff;
+}
+
+.naglowek {
+  background: linear-gradient(135deg, #6554e8, #9276f4);
+  color: #fff;
+}
+
+.nawigacja {
+  width: 90%;
+  max-width: 1050px;
+  min-height: 70px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nawigacja a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.nawigacja .logo {
+  margin-right: auto;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.przycisk-motywu {
+  border: 1px solid #fff;
+  border-radius: 20px;
+  padding: 8px 14px;
+  background: transparent;
+  color: #fff;
+  cursor: pointer;
+}
+
+.powitanie {
+  width: 90%;
+  max-width: 1050px;
+  margin: auto;
+  padding: 70px 0 85px;
+}
+
+.powitanie h1 {
+  margin: 8px 0;
+  font-size: 3.5rem;
+  line-height: 1.1;
+}
+
+.powitanie p {
+  max-width: 550px;
+}
+
+.etykieta {
+  margin-bottom: 8px;
+  color: #6957e8;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.powitanie .etykieta {
+  color: #e8e3ff;
+}
+
+.przycisk {
+  display: inline-block;
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  background: #6957e8;
+  color: #fff;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.przycisk:hover {
+  background: #5040c8;
+}
+
+.powitanie .przycisk {
+  margin-top: 10px;
+  background: #fff;
+  color: #5142ca;
+}
+
+.sekcja {
+  width: 90%;
+  max-width: 1050px;
+  margin: 55px auto;
+}
+
+.sekcja h2 {
+  margin-top: 0;
+}
+
+.karty {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.karta {
+  padding: 20px;
+  border: 1px solid #e7e5f2;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(37, 31, 82, 0.08);
+}
+
+body.ciemny-motyw .karta,
+body.ciemny-motyw .ciekawostka,
+body.ciemny-motyw .logowanie {
+  border-color: #39394e;
+  background: #232335;
+}
+
+.karta .ikona {
+  font-size: 1.8rem;
+}
+
+.karta h3 {
+  margin: 8px 0 4px;
+}
+
+.karta p,
+.tekst-ciekawostki {
+  color: #68677a;
+}
+
+body.ciemny-motyw .karta p,
+body.ciemny-motyw .tekst-ciekawostki {
+  color: #c1bfd0;
+}
+
+.ciekawostka,
+.logowanie {
+  padding: 25px;
+  border: 1px solid #e7e5f2;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(37, 31, 82, 0.08);
+}
+
+.tekst-ciekawostki {
+  font-size: 1.1rem;
+}
+
+.logowanie form {
+  margin-top: 15px;
+}
+
+.logowanie label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+.wiersz-formularza {
+  display: flex;
+  gap: 10px;
+}
+
+.wiersz-formularza input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #e7e5f2;
+  border-radius: 10px;
+  background: #f5f4ff;
+  color: #202034;
+  font: inherit;
+}
+
+body.ciemny-motyw .wiersz-formularza input {
+  border-color: #39394e;
+  background: #171725;
+  color: #f5f3ff;
+}
+
+.komunikat {
+  min-height: 24px;
+  color: #6957e8;
+  font-weight: bold;
+}
+
+footer {
+  padding: 18px;
+  color: #68677a;
+  text-align: center;
+}
+
+body.ciemny-motyw footer {
+  color: #c1bfd0;
+}
